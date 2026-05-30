@@ -1,0 +1,17 @@
+# env files
+.env
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+
+# venv
+venv/
+
+# docker
+*.log
+
+# IDE
+.vscode/
+.idea/
